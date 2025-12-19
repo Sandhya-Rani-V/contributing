@@ -1,3 +1,6 @@
+Trying out git. This seems cool.
+
+
 Contributing to Esri Open Source Projects
 =========================================
 
